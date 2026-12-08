@@ -1,16 +1,16 @@
 {
-  "name": "tales-of-fantasy-multiplayer",
-  "version": "1.0.0",
-  "private": true,
-  "description": "Servidor WebSocket inicial para Tales of Fantasy (até 10 jogadores)",
+  "name": "tales-of-fantasy-server",
+  "version": "7.0.0",
+  "description": "Servidor multiplayer do Tales of Fantasy (WebSocket)",
   "main": "server.js",
+  "private": true,
   "scripts": {
     "start": "node server.js"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=18"
   },
   "dependencies": {
-    "ws": "^8.18.3"
+    "ws": "^8.18.0"
   }
 }
